@@ -1,0 +1,6 @@
+llama.cpp/
+server.log
+*.log
+__pycache__/
+.env
+.noct_cache/

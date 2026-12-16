@@ -1,0 +1,4 @@
+-keep class com.faixa.luna0048.** { *; }
+-dontwarn org.conscrypt.**
+-dontwarn org.bouncycastle.**
+-dontwarn org.openjsse.**
